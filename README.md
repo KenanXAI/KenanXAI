@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I'm Kenan 👋
 
-<!--
-**KenanXAI/KenanXAI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Engineer based in Berlin. I build Python and AI applications —
+from scheduling engines to LLM-powered tools that solve real problems.
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **parceval-planner** *(private, team project)* | Chat-based shift planner for a youth welfare organisation. An LLM handles the conversation, a tested scheduling engine builds the roster and enforces German working-time rules. | Next.js · TypeScript · Claude API · Zod · Vitest |
+| [**JavaQuizApp**](https://github.com/KenanXAI/JavaQuizApp-Final) | Desktop quiz application with a graphical interface. | Java · Swing |
+| **Hospital project** | Coming soon. | Python |
+
+### Tech
+
+Python · Java · TypeScript · Next.js · React · AWS · Git · GitHub Actions
+
+### Languages
+
+Turkish · English · German
+
+### Contact
+
+📫 kenanmaman@icloud.com · [LinkedIn](https://www.linkedin.com/in/kenan-maman-ab4b93286)
